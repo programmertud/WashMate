@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works | WashMate – Fresh Clothes. Less Hassle.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand" aria-label="WashMate Home">
+        <img src="../assets/images/logo.png" alt="WashMate logo" class="brand__logo">
+        <div class="brand__text">
+          <span class="brand__name">WashMate</span>
+          <span class="brand__tagline">Fresh Clothes. Less Hassle.</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+          <li><a href="how-it-works.html" class="nav-link nav-link--active">How It Works</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="booking.html" class="nav-link">Booking</a></li>
+          <li><a href="tracking.html" class="nav-link">Track Order</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="booking.html" class="btn btn--primary btn--sm nav-cta">Book a Pickup</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Step-by-Step Process</span>
+        <h1>How WashMate Works</h1>
+        <p>From online booking to doorstep delivery, every stage of the WashMate workflow is structured for speed, hygiene, and peace of mind.</p>
+      </div>
+    </section>
+
+    <!-- 6-Step Timeline -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="grid grid--3">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <h3>Step 1: Choose Your Service</h3>
+            <p class="mt-sm">Customers review our packages—Basic Wash, Wash and Fold, Premium Care, or Express Wash—and select the option that fits their garments.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <h3>Step 2: Schedule a Pickup</h3>
+            <p class="mt-sm">Customers enter their pickup address, preferred date, and convenient time window using our online reservation form.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <h3>Step 3: Laundry Collection</h3>
+            <p class="mt-sm">WashMate pickup staff arrives at the scheduled slot, weighs and tags the laundry bag, and confirms special garment notes.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">4</div>
+            <h3>Step 4: Washing and Cleaning</h3>
+            <p class="mt-sm">Garments are sorted by color and fabric type, washed with gentle detergents, dried at safe temperatures, and neatly folded.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">5</div>
+            <h3>Step 5: Quality Inspection</h3>
+            <p class="mt-sm">Before sealing, staff checks garment cleanliness, dryness, item count, and folding neatness against our quality checklist.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-number">6</div>
+            <h3>Step 6: Delivery</h3>
+            <p class="mt-sm">Clean, fresh, and neatly packaged laundry is delivered right back to the customer's doorstep on schedule.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Blueprint Overview -->
+    <section class="section section--cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Service Management Concept</span>
+          <h2 class="section-title">WashMate Service Blueprint Summary</h2>
+          <p class="section-subtitle">Mapping Customer Actions, Frontstage, Backstage, and Support Processes across all six service stages.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Blueprint Layer</th>
+                <th>Booking</th>
+                <th>Pickup</th>
+                <th>Washing</th>
+                <th>Quality Inspection</th>
+                <th>Delivery</th>
+                <th>Feedback</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Customer Actions</strong></td>
+                <td>Selects package &amp; submits booking form</td>
+                <td>Hands over laundry bag to rider</td>
+                <td>Checks simulated order status</td>
+                <td>Awaits completion notice</td>
+                <td>Receives clean laundry</td>
+                <td>Submits review or rating</td>
+              </tr>
+              <tr>
+                <td colspan="7" style="background-color: var(--color-powder-blue-light); font-weight: 700; text-align: center;">
+                  ── Line of Interaction ──
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Frontstage (Visible)</strong></td>
+                <td>Website booking interface displays options</td>
+                <td>Rider greets, weighs &amp; tags bag</td>
+                <td>Status updates shown on tracker</td>
+                <td>Staff prepares final packaging</td>
+                <td>Rider hands over sealed bundle</td>
+                <td>Feedback form &amp; support reply</td>
+              </tr>
+              <tr>
+                <td colspan="7" style="background-color: var(--color-mint-light); font-weight: 700; text-align: center;">
+                  ── Line of Visibility ──
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Backstage (Invisible)</strong></td>
+                <td>Staff logs reservation &amp; assigns route</td>
+                <td>Transports tagged bags to hub</td>
+                <td>Sorting, washing, drying &amp; folding</td>
+                <td>Checklist audit &amp; stain re-check</td>
+                <td>Schedules return delivery route</td>
+                <td>Reviews feedback for improvements</td>
+              </tr>
+              <tr>
+                <td colspan="7" style="background-color: var(--color-yellow-light); font-weight: 700; text-align: center;">
+                  ── Line of Internal Interaction ──
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Support Processes</strong></td>
+                <td>Static web interface &amp; schedule board</td>
+                <td>Route planning &amp; tagging system</td>
+                <td>Washers, dryers &amp; eco detergents</td>
+                <td>Quality standards &amp; packaging supplies</td>
+                <td>Delivery dispatch checklist</td>
+                <td>Service quality log &amp; training</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="text-center mt-xl">
+          <a href="booking.html" class="btn btn--primary">Try the Booking Form</a>
+          <a href="tracking.html" class="btn btn--outline">View Sample Order Tracker</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand">
+            <img src="../assets/images/logo.png" alt="WashMate logo" class="brand__logo">
+            <div class="brand__text">
+              <span class="brand__name">WashMate</span>
+              <span class="brand__tagline">Fresh Clothes. Less Hassle.</span>
+            </div>
+          </a>
+          <p>WashMate is an academic Service Management final project demonstrating an online laundry pickup and delivery reservation system.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="why-choose-us.html">Why Choose Us</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Services &amp; Tools</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="pricing.html">Pricing &amp; Packages</a></li>
+            <li><a href="gallery.html">Service Gallery</a></li>
+            <li><a href="booking.html">Book a Pickup</a></li>
+            <li><a href="tracking.html">Track Sample Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Contact (Fictional)</h3>
+          <ul class="footer-contact">
+            <li>124 Sampaguita Avenue, Barangay San Isidro, Metro Manila</li>
+            <li>Phone: (02) 8555-0194 / +63 917 555 0148</li>
+            <li>Email: hello@washmate-demo.example</li>
+            <li>Hours: Mon–Sun, 7:00 AM – 8:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 WashMate Laundry Pickup &amp; Delivery Reservation System. Academic Demonstration Project.</span>
+        <span>Built with Semantic HTML5 &amp; Pure CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

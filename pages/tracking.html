@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Order | WashMate – Fresh Clothes. Less Hassle.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand" aria-label="WashMate Home">
+        <img src="../assets/images/logo.png" alt="WashMate logo" class="brand__logo">
+        <div class="brand__text">
+          <span class="brand__name">WashMate</span>
+          <span class="brand__tagline">Fresh Clothes. Less Hassle.</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="booking.html" class="nav-link">Booking</a></li>
+          <li><a href="tracking.html" class="nav-link nav-link--active">Track Order</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="booking.html" class="btn btn--primary btn--sm nav-cta">Book a Pickup</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Order Status Demo</span>
+        <h1>Track Laundry Order Progress</h1>
+        <p>View how WashMate keeps customers informed at every processing stage—from pickup to doorstep delivery.</p>
+      </div>
+    </section>
+
+    <section class="section section--cream">
+      <div class="container">
+
+        <div class="demo-notice" role="note">
+          <strong>Simulated Order Tracking Demonstration:</strong> This page displays a static, illustrative sample order using HTML5 and CSS3 only. It is not connected to a live database or real-time GPS tracking system.
+        </div>
+
+        <article class="tracking-card">
+          <div class="tracking-header">
+            <div>
+              <span class="tracking-meta-label">Order Number</span>
+              <span class="tracking-meta-value">WM-2026-001</span>
+            </div>
+            <div>
+              <span class="tracking-meta-label">Laundry Package</span>
+              <span class="tracking-meta-value">Wash and Fold</span>
+            </div>
+            <div>
+              <span class="tracking-meta-label">Estimated Weight</span>
+              <span class="tracking-meta-value">6.0 kg (₱258)</span>
+            </div>
+            <div>
+              <span class="tracking-meta-label">Current Status</span>
+              <span class="badge badge--coral" style="margin-top: 4px;">Washing and Drying</span>
+            </div>
+          </div>
+
+          <h2 class="mb-md" style="font-size: 1.35rem;">Order Progress Timeline</h2>
+
+          <ol class="tracking-timeline" aria-label="Sample order progress steps">
+            <li class="tracking-step tracking-step--done">
+              <div class="tracking-step__dot">✓</div>
+              <h3 style="font-size: 0.98rem;">1. Request Received</h3>
+              <p style="font-size: 0.84rem;" class="mt-xs">Reservation logged</p>
+            </li>
+
+            <li class="tracking-step tracking-step--done">
+              <div class="tracking-step__dot">✓</div>
+              <h3 style="font-size: 0.98rem;">2. Pickup Completed</h3>
+              <p style="font-size: 0.84rem;" class="mt-xs">Bag weighed &amp; tagged</p>
+            </li>
+
+            <li class="tracking-step tracking-step--active" aria-current="step">
+              <div class="tracking-step__dot">3</div>
+              <h3 style="font-size: 0.98rem;">3. Washing and Drying</h3>
+              <p style="font-size: 0.84rem; color: var(--color-teal-dark); font-weight: 700;" class="mt-xs">Current Stage</p>
+            </li>
+
+            <li class="tracking-step tracking-step--pending">
+              <div class="tracking-step__dot">4</div>
+              <h3 style="font-size: 0.98rem;">4. Quality Inspection</h3>
+              <p style="font-size: 0.84rem;" class="mt-xs">Pending check</p>
+            </li>
+
+            <li class="tracking-step tracking-step--pending">
+              <div class="tracking-step__dot">5</div>
+              <h3 style="font-size: 0.98rem;">5. Ready for Delivery</h3>
+              <p style="font-size: 0.84rem;" class="mt-xs">Awaiting dispatch</p>
+            </li>
+
+            <li class="tracking-step tracking-step--pending">
+              <div class="tracking-step__dot">6</div>
+              <h3 style="font-size: 0.98rem;">6. Completed</h3>
+              <p style="font-size: 0.84rem;" class="mt-xs">Doorstep handoff</p>
+            </li>
+          </ol>
+
+          <div class="mt-xl flex" style="flex-wrap: wrap;">
+            <a href="booking.html" class="btn btn--primary">Create New Sample Booking</a>
+            <a href="how-it-works.html" class="btn btn--outline">Review Service Blueprint</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand">
+            <img src="../assets/images/logo.png" alt="WashMate logo" class="brand__logo">
+            <div class="brand__text">
+              <span class="brand__name">WashMate</span>
+              <span class="brand__tagline">Fresh Clothes. Less Hassle.</span>
+            </div>
+          </a>
+          <p>WashMate is an academic Service Management final project demonstrating an online laundry pickup and delivery reservation system.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="why-choose-us.html">Why Choose Us</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Services &amp; Tools</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="pricing.html">Pricing &amp; Packages</a></li>
+            <li><a href="gallery.html">Service Gallery</a></li>
+            <li><a href="booking.html">Book a Pickup</a></li>
+            <li><a href="tracking.html">Track Sample Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Contact (Fictional)</h3>
+          <ul class="footer-contact">
+            <li>124 Sampaguita Avenue, Barangay San Isidro, Metro Manila</li>
+            <li>Phone: (02) 8555-0194 / +63 917 555 0148</li>
+            <li>Email: hello@washmate-demo.example</li>
+            <li>Hours: Mon–Sun, 7:00 AM – 8:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 WashMate Laundry Pickup &amp; Delivery Reservation System. Academic Demonstration Project.</span>
+        <span>Built with Semantic HTML5 &amp; Pure CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

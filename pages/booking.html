@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Pickup | WashMate – Fresh Clothes. Less Hassle.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="../index.html" class="brand" aria-label="WashMate Home">
+        <img src="../assets/images/logo.png" alt="WashMate logo" class="brand__logo">
+        <div class="brand__text">
+          <span class="brand__name">WashMate</span>
+          <span class="brand__tagline">Fresh Clothes. Less Hassle.</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+          <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="booking.html" class="nav-link nav-link--active">Booking</a></li>
+          <li><a href="tracking.html" class="nav-link">Track Order</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="booking.html" class="btn btn--primary btn--sm nav-cta">Book a Pickup</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Laundry Reservation</span>
+        <h1>Schedule a Laundry Pickup</h1>
+        <p>Complete the sample reservation form below to simulate booking a WashMate laundry pickup and delivery.</p>
+      </div>
+    </section>
+
+    <section class="section section--cream">
+      <div class="container" style="max-width: 900px;">
+
+        <div class="demo-notice" role="note">
+          <strong>Academic Demonstration Notice:</strong> This is a static sample reservation interface built with HTML5 and CSS3 only. Submitting this form does not collect, store, or transmit real customer information to any server.
+        </div>
+
+        <div id="demo-confirmation" class="demo-confirmation" role="status">
+          <h3>Sample Reservation Previewed!</h3>
+          <p class="mt-sm">Thank you for testing the WashMate booking interface. Because this is a static academic project without a backend database, no real booking was transmitted. You may inspect our <a href="tracking.html"><strong>Simulated Order Tracker</strong></a> to see how order progress is presented.</p>
+        </div>
+
+        <form class="form-card" action="#demo-confirmation" method="get">
+          <p class="mb-md" style="font-size: 0.9rem;">Fields marked with <span class="required-mark">*</span> are required.</p>
+
+          <!-- Customer Information -->
+          <fieldset class="form-fieldset">
+            <legend class="form-legend">Customer Information</legend>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="customer-name" class="form-label">Customer Name <span class="required-mark">*</span></label>
+                <input type="text" id="customer-name" name="customer_name" class="form-control" placeholder="e.g., Maria Clara Santos" required minlength="2">
+              </div>
+
+              <div class="form-group">
+                <label for="contact-number" class="form-label">Contact Number <span class="required-mark">*</span></label>
+                <input type="tel" id="contact-number" name="contact_number" class="form-control" placeholder="e.g., 0917 555 0148" pattern="[0-9+\-\s()]{7,20}" required>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="email-address" class="form-label">Email Address <span class="required-mark">*</span></label>
+                <input type="email" id="email-address" name="email_address" class="form-control" placeholder="e.g., sample.customer@example.com" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Pickup Information -->
+          <fieldset class="form-fieldset">
+            <legend class="form-legend">Pickup Information</legend>
+            <div class="form-grid">
+              <div class="form-group form-group--full">
+                <label for="pickup-address" class="form-label">Pickup Address <span class="required-mark">*</span></label>
+                <input type="text" id="pickup-address" name="pickup_address" class="form-control" placeholder="House/Unit No., Street, Barangay, City" required minlength="8">
+              </div>
+
+              <div class="form-group">
+                <label for="pickup-date" class="form-label">Preferred Pickup Date <span class="required-mark">*</span></label>
+                <input type="date" id="pickup-date" name="pickup_date" class="form-control" required>
+              </div>
+
+              <div class="form-group">
+                <label for="pickup-time" class="form-label">Preferred Pickup Time <span class="required-mark">*</span></label>
+                <select id="pickup-time" name="pickup_time" class="form-control" required>
+                  <option value="">-- Select a time slot --</option>
+                  <option value="morning">Morning (8:00 AM – 11:00 AM)</option>
+                  <option value="midday">Midday (11:00 AM – 2:00 PM)</option>
+                  <option value="afternoon">Afternoon (2:00 PM – 5:00 PM)</option>
+                  <option value="evening">Evening (5:00 PM – 8:00 PM)</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Laundry Service -->
+          <fieldset class="form-fieldset">
+            <legend class="form-legend">Laundry Service</legend>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="laundry-package" class="form-label">Select Laundry Package <span class="required-mark">*</span></label>
+                <select id="laundry-package" name="laundry_package" class="form-control" required>
+                  <option value="">-- Choose a package --</option>
+                  <option value="basic-wash">Basic Wash (₱99 / 3 kg)</option>
+                  <option value="wash-and-fold">Wash and Fold (₱129 / 3 kg)</option>
+                  <option value="premium-care">Premium Care (₱179 / 3 kg)</option>
+                  <option value="express-wash">Express Wash (₱199 / 3 kg)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="estimated-weight" class="form-label">Estimated Laundry Weight (kg) <span class="required-mark">*</span></label>
+                <input type="number" id="estimated-weight" name="estimated_weight" class="form-control" min="3" max="50" step="0.5" placeholder="Minimum 3 kg" required>
+              </div>
+
+              <div class="form-group form-group--full">
+                <span class="form-label">Select Additional Services (Optional)</span>
+                <div class="checkbox-grid">
+                  <label class="check-option">
+                    <input type="checkbox" name="addons" value="hypoallergenic">
+                    Hypoallergenic Detergent (+₱25)
+                  </label>
+                  <label class="check-option">
+                    <input type="checkbox" name="addons" value="stain-treatment">
+                    Pre-Wash Stain Treatment (+₱30)
+                  </label>
+                  <label class="check-option">
+                    <input type="checkbox" name="addons" value="steam-press">
+                    Light Steam &amp; Hanger Pack (+₱45)
+                  </label>
+                  <label class="check-option">
+                    <input type="checkbox" name="addons" value="fabric-softener">
+                    Extra Fabric Softener (+₱20)
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="delivery-preference" class="form-label">Delivery Preference <span class="required-mark">*</span></label>
+                <select id="delivery-preference" name="delivery_preference" class="form-control" required>
+                  <option value="">-- Choose delivery option --</option>
+                  <option value="doorstep">Doorstep Delivery (Hand directly to customer)</option>
+                  <option value="lobby-guard">Leave with Lobby / Security Desk</option>
+                  <option value="shop-pickup">Self-Pickup at WashMate Hub</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Additional Information -->
+          <fieldset class="form-fieldset">
+            <legend class="form-legend">Additional Information</legend>
+            <div class="form-grid">
+              <div class="form-group form-group--full">
+                <label for="special-instructions" class="form-label">Special Instructions</label>
+                <textarea id="special-instructions" name="special_instructions" rows="3" class="form-control" placeholder="Gate code, landmark near pickup address, or preferred detergent scent..."></textarea>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="delicate-notes" class="form-label">Notes About Delicate Garments</label>
+                <textarea id="delicate-notes" name="delicate_notes" rows="3" class="form-control" placeholder="List silk, wool, lace, or hand-wash-only items included in your bag..."></textarea>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary">Submit Request</button>
+            <button type="reset" class="btn btn--outline">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand">
+            <img src="../assets/images/logo.png" alt="WashMate logo" class="brand__logo">
+            <div class="brand__text">
+              <span class="brand__name">WashMate</span>
+              <span class="brand__tagline">Fresh Clothes. Less Hassle.</span>
+            </div>
+          </a>
+          <p>WashMate is an academic Service Management final project demonstrating an online laundry pickup and delivery reservation system.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="why-choose-us.html">Why Choose Us</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Services &amp; Tools</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="pricing.html">Pricing &amp; Packages</a></li>
+            <li><a href="gallery.html">Service Gallery</a></li>
+            <li><a href="booking.html">Book a Pickup</a></li>
+            <li><a href="tracking.html">Track Sample Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Contact (Fictional)</h3>
+          <ul class="footer-contact">
+            <li>124 Sampaguita Avenue, Barangay San Isidro, Metro Manila</li>
+            <li>Phone: (02) 8555-0194 / +63 917 555 0148</li>
+            <li>Email: hello@washmate-demo.example</li>
+            <li>Hours: Mon–Sun, 7:00 AM – 8:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 WashMate Laundry Pickup &amp; Delivery Reservation System. Academic Demonstration Project.</span>
+        <span>Built with Semantic HTML5 &amp; Pure CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

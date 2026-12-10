@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WashMate – Laundry Pickup and Delivery Reservation System. Fresh Clothes. Less Hassle. Academic Service Management Project.">
+  <title>WashMate | Fresh Clothes. Less Hassle.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Header & CSS-Only Responsive Navigation -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="WashMate Home">
+        <img src="assets/images/logo.png" alt="WashMate water droplet and folded garment logo" class="brand__logo">
+        <div class="brand__text">
+          <span class="brand__name">WashMate</span>
+          <span class="brand__tagline">Fresh Clothes. Less Hassle.</span>
+        </div>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link nav-link--active">Home</a></li>
+          <li><a href="pages/about.html" class="nav-link">About Us</a></li>
+          <li><a href="pages/services.html" class="nav-link">Services</a></li>
+          <li><a href="pages/pricing.html" class="nav-link">Pricing</a></li>
+          <li><a href="pages/how-it-works.html" class="nav-link">How It Works</a></li>
+          <li><a href="pages/gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="pages/booking.html" class="nav-link">Booking</a></li>
+          <li><a href="pages/tracking.html" class="nav-link">Track Order</a></li>
+          <li><a href="pages/contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="pages/booking.html" class="btn btn--primary btn--sm nav-cta">Book a Pickup</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge badge--mint">Door-to-Door Laundry Service</span>
+          <h1 class="hero__title">Fresh Clothes. <span>Less Hassle.</span></h1>
+          <p class="hero__lead">
+            WashMate is your reliable online laundry pickup and delivery reservation platform. Explore transparent packages, schedule doorstep collection in minutes, and enjoy professionally washed, neatly folded garments without leaving home.
+          </p>
+          <div class="hero-actions">
+            <a href="pages/booking.html" class="btn btn--primary">Book a Pickup</a>
+            <a href="pages/services.html" class="btn btn--outline">Explore Services</a>
+          </div>
+          <div class="hero-highlights">
+            <span>✓ Transparent ₱ Pricing</span>
+            <span>✓ Scheduled Doorstep Pickup</span>
+            <span>✓ Hygienic Garment Care</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-media__frame">
+            <img src="assets/images/hero-laundry.jpg" alt="Freshly washed and neatly folded pastel and white cotton towels in a minimalist woven basket">
+          </div>
+          <div class="hero-float-card">
+            <strong>Starting at ₱99 / 3 kg</strong>
+            <span>Simulated Academic Service Demo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotional Announcement -->
+    <section class="section--compact section--white">
+      <div class="container">
+        <div class="promo-strip">
+          <p><strong>Illustrative Offer:</strong> Enjoy <strong>15% OFF</strong> your first Wash &amp; Fold reservation + Free Pickup on orders 6 kg and above!</p>
+          <a href="pages/pricing.html#special-offers" class="btn btn--white btn--sm">View Special Offers</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlighted Business Benefits -->
+    <section class="section section--cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Why WashMate</span>
+          <h2 class="section-title">Designed Around Your Busy Schedule</h2>
+          <p class="section-subtitle">
+            Traditional laundry errands take hours of sorting, waiting, and carrying heavy bags. WashMate streamlines every step through a structured digital reservation experience.
+          </p>
+        </div>
+
+        <div class="grid grid--4">
+          <article class="card">
+            <div class="icon-box">01</div>
+            <h3>Time-Saving Pickup</h3>
+            <p>Book a preferred collection slot online and let our staff handle pickup and doorstep return.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box icon-box--blue">02</div>
+            <h3>Clear, Honest Pricing</h3>
+            <p>Compare packages upfront per 3 kg load with no hidden charges or confusing rate cards.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box icon-box--coral">03</div>
+            <h3>Quality Garment Care</h3>
+            <p>Color-sorted washing, gentle detergents, and careful folding tailored to each fabric type.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box icon-box--yellow">04</div>
+            <h3>Organized Tracking</h3>
+            <p>View clear laundry processing stages from collection and washing to final quality inspection.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brief Overview of Laundry Services -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Our Services</span>
+          <h2 class="section-title">Carefully Tailored Laundry Solutions</h2>
+          <p class="section-subtitle">
+            Whether it is everyday wear, crisp office attire, or bulky household linens, WashMate has a dedicated care option.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="assets/images/laundry-service-1.jpg" alt="Neatly folded everyday clothes stacked in a clean white laundry basket">
+            </div>
+            <div class="service-card__body">
+              <h3>Wash, Dry &amp; Fold</h3>
+              <p>Our everyday favorite for busy students and professionals—washed, dried, and crisply folded.</p>
+              <ul class="service-card__benefits">
+                <li>Color-separated wash cycles</li>
+                <li>Fresh fabric-safe detergent</li>
+                <li>Ready-to-store neat folding</li>
+              </ul>
+              <div class="service-card__footer">
+                <span class="price-tag">₱129 / 3 kg</span>
+                <a href="pages/services.html" class="btn btn--secondary btn--sm">Learn More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="assets/images/laundry-service-2.jpg" alt="Freshly pressed dress shirts and delicate blouses on wooden hangers">
+            </div>
+            <div class="service-card__body">
+              <h3>Premium &amp; Delicate Care</h3>
+              <p>Gentle low-temperature care and garment-friendly handling for office wear and delicate fabrics.</p>
+              <ul class="service-card__benefits">
+                <li>Mild hypoallergenic wash</li>
+                <li>Hanger or protective fold finish</li>
+                <li>Detailed quality inspection</li>
+              </ul>
+              <div class="service-card__footer">
+                <span class="price-tag">₱179 / 3 kg</span>
+                <a href="pages/services.html" class="btn btn--secondary btn--sm">Learn More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="assets/images/laundry-service-3.jpg" alt="Crisp white hotel-style bedsheets and fluffy folded bath towels">
+            </div>
+            <div class="service-card__body">
+              <h3>Bedding &amp; Linen Cleaning</h3>
+              <p>Deep hygienic wash and thorough drying for bedsheets, pillowcases, blankets, and towels.</p>
+              <ul class="service-card__benefits">
+                <li>High-capacity sanitized drums</li>
+                <li>Softness-preserving rinse</li>
+                <li>Sealed clean packaging</li>
+              </ul>
+              <div class="service-card__footer">
+                <span class="price-tag">₱179 / 3 kg</span>
+                <a href="pages/services.html" class="btn btn--secondary btn--sm">Learn More</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="text-center mt-xl">
+          <a href="pages/services.html" class="btn btn--primary">View All 6 Services</a>
+          <a href="pages/pricing.html" class="btn btn--outline">Compare Packages</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Laundry Care Tips & Quick Navigation -->
+    <section class="section section--blue">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Garment Care Guide</span>
+          <h2 class="section-title">Essential Laundry Care Tips</h2>
+          <p class="section-subtitle">
+            Simple habits that keep your favorite clothes looking newer for longer—and practices our staff follows every day.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <h3>1. Separate Whites &amp; Colors</h3>
+            <p>Sorting lights, darks, and bright colors prevents dye transfer and keeps white fabrics crisp.</p>
+          </article>
+          <article class="card">
+            <h3>2. Check Garment Care Labels</h3>
+            <p>Always review washing symbols for water temperature, gentle cycles, and air-drying requirements.</p>
+          </article>
+          <article class="card">
+            <h3>3. Handle Delicates Carefully</h3>
+            <p>Lace, silk, and knitwear benefit from mesh laundry bags, mild detergents, and low-spin cycles.</p>
+          </article>
+          <article class="card">
+            <h3>4. Avoid Overloading Machines</h3>
+            <p>Leaving space in the drum allows water and detergent to circulate evenly for a cleaner rinse.</p>
+          </article>
+          <article class="card">
+            <h3>5. Store Clothes Properly</h3>
+            <p>Ensure garments are completely dry before folding or hanging to prevent odors and mildew.</p>
+          </article>
+          <article class="card">
+            <h3>Need More Details?</h3>
+            <p>Explore our step-by-step service process, competitive advantages, and simulated order tracker.</p>
+            <div class="mt-md">
+              <a href="pages/how-it-works.html" class="btn btn--secondary btn--sm">How It Works</a>
+              <a href="pages/tracking.html" class="btn btn--outline btn--sm">Track Order</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section (HTML5 + CSS3 Only) -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Frequently Asked Questions</span>
+          <h2 class="section-title">Quick Answers About WashMate</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question">How does the pickup service work?</summary>
+            <div class="faq-answer">
+              <p>Simply fill out our sample Booking form with your preferred date, time window, and address. Our pickup staff collects your laundry bag, tags it, and delivers it back once cleaning and inspection are complete.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">What laundry packages are available?</summary>
+            <div class="faq-answer">
+              <p>We offer four main illustrative packages per 3 kg load: Basic Wash (₱99), Wash and Fold (₱129), Premium Care (₱179), and Express Wash (₱199).</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">How long does laundry processing take?</summary>
+            <div class="faq-answer">
+              <p>Standard packages are typically ready within 24 to 48 hours, while Express Wash offers priority same-day or next-morning turnaround.</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">Do you accept delicate garments?</summary>
+            <div class="faq-answer">
+              <p>Yes. Our Premium Care and Delicate Garment Care options use gentle wash cycles, mild detergents, and special folding or hanger finishing.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section section--teal text-center">
+      <div class="container">
+        <span class="badge badge--yellow mb-sm">Academic Service Management Demo</span>
+        <h2>Ready for Fresh Clothes with Less Hassle?</h2>
+        <p class="mt-sm mb-lg" style="max-width: 620px; margin-inline: auto;">
+          Try our interactive reservation form or inspect the simulated order tracking timeline to experience the WashMate digital service flow.
+        </p>
+        <div class="flex" style="justify-content: center; flex-wrap: wrap;">
+          <a href="pages/booking.html" class="btn btn--white">Book a Pickup Now</a>
+          <a href="pages/why-choose-us.html" class="btn btn--coral">Why Choose WashMate</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <img src="assets/images/logo.png" alt="WashMate logo" class="brand__logo">
+            <div class="brand__text">
+              <span class="brand__name">WashMate</span>
+              <span class="brand__tagline">Fresh Clothes. Less Hassle.</span>
+            </div>
+          </a>
+          <p>
+            WashMate is an academic Service Management final project demonstrating a modern, customer-centered online laundry pickup and delivery reservation system.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/about.html">About Us</a></li>
+            <li><a href="pages/how-it-works.html">How It Works</a></li>
+            <li><a href="pages/why-choose-us.html">Why Choose Us</a></li>
+            <li><a href="pages/testimonials.html">Testimonials</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Services &amp; Tools</h3>
+          <ul class="footer-links">
+            <li><a href="pages/services.html">Our Services</a></li>
+            <li><a href="pages/pricing.html">Pricing &amp; Packages</a></li>
+            <li><a href="pages/gallery.html">Service Gallery</a></li>
+            <li><a href="pages/booking.html">Book a Pickup</a></li>
+            <li><a href="pages/tracking.html">Track Sample Order</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact (Fictional)</h3>
+          <ul class="footer-contact">
+            <li>124 Sampaguita Avenue, Barangay San Isidro, Metro Manila</li>
+            <li>Phone: (02) 8555-0194 / +63 917 555 0148</li>
+            <li>Email: hello@washmate-demo.example</li>
+            <li>Hours: Mon–Sun, 7:00 AM – 8:00 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 WashMate Laundry Pickup &amp; Delivery Reservation System. Academic Demonstration Project.</span>
+        <span>Built with Semantic HTML5 &amp; Pure CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
