@@ -799,3 +799,201 @@
 .data-table tr:last-child td {
   border-bottom: none;
 }
+
+
+/* ==========================================================================
+   Pure CSS3 Animations & Aesthetic Polish
+   ========================================================================== */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatGentle {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pulseStatus {
+  0% {
+    box-shadow: 0 0 0 0 rgba(244, 182, 168, 0.75);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(244, 182, 168, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(244, 182, 168, 0);
+  }
+}
+
+@keyframes faqReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Soft Ambient Hero Glow */
+.hero {
+  overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero::before {
+  width: 340px;
+  height: 340px;
+  top: -110px;
+  right: -90px;
+  background: radial-gradient(circle, rgba(184, 227, 213, 0.45) 0%, rgba(184, 227, 213, 0) 70%);
+}
+
+.hero::after {
+  width: 280px;
+  height: 280px;
+  bottom: -90px;
+  left: -80px;
+  background: radial-gradient(circle, rgba(217, 236, 247, 0.65) 0%, rgba(217, 236, 247, 0) 70%);
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+}
+
+/* Smooth Entrance Animations */
+.hero-content {
+  animation: fadeUp 0.7s ease-out both;
+}
+
+.hero-media {
+  animation: fadeUp 0.85s ease-out 0.12s both;
+}
+
+.hero-float-card {
+  animation: floatGentle 4.2s ease-in-out infinite;
+}
+
+.page-hero h1,
+.page-hero p {
+  animation: fadeUp 0.6s ease-out both;
+}
+
+.section-header {
+  animation: fadeUp 0.65s ease-out both;
+}
+
+/* Enhanced Navigation & Brand Micro-Interactions */
+.brand__logo {
+  transition: transform var(--transition-base);
+}
+
+.brand:hover .brand__logo {
+  transform: scale(1.06) rotate(-2deg);
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.65rem;
+  right: 0.65rem;
+  bottom: 0.2rem;
+  height: 2px;
+  border-radius: 2px;
+  background-color: var(--color-teal);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform var(--transition-fast);
+}
+
+.nav-link:hover::after,
+.nav-link--active::after {
+  transform: scaleX(1);
+}
+
+/* Card & Button Polish */
+.btn:active {
+  transform: translateY(0);
+}
+
+.card,
+.service-card,
+.pricing-card,
+.step-card,
+.testimonial-card,
+.gallery-item {
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.card:hover,
+.step-card:hover,
+.testimonial-card:hover,
+.gallery-item:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-mint);
+}
+
+.service-card:hover,
+.pricing-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.icon-box,
+.step-number {
+  transition: transform var(--transition-base), background-color var(--transition-base);
+}
+
+.card:hover .icon-box,
+.step-card:hover .step-number {
+  transform: scale(1.08);
+}
+
+/* Active Tracking Stage Pulse */
+.tracking-step--active .tracking-step__dot {
+  animation: pulseStatus 2s infinite;
+}
+
+/* FAQ Smooth Open */
+.faq-item[open] .faq-answer {
+  animation: faqReveal 0.25s ease-out;
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
